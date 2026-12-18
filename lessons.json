@@ -1,0 +1,146 @@
+[
+  {
+    "number": 1,
+    "slug": "variables",
+    "folder": "leccion1_variables",
+    "source": "example/leccion1_variables/_variables.cpp",
+    "title_es": "Variables y const",
+    "title_en": "Variables and const"
+  },
+  {
+    "number": 2,
+    "slug": "types",
+    "folder": "leccion2_types",
+    "source": "example/leccion2_types/_types.cpp",
+    "title_es": "Tipos y conversiones",
+    "title_en": "Types and conversions"
+  },
+  {
+    "number": 3,
+    "slug": "functions",
+    "folder": "leccion3_functions",
+    "source": "example/leccion3_functions/_functions.cpp",
+    "title_es": "Funciones",
+    "title_en": "Functions"
+  },
+  {
+    "number": 4,
+    "slug": "control_flow",
+    "folder": "leccion4_control_flow",
+    "source": "example/leccion4_control_flow/_control_flow.cpp",
+    "title_es": "Condiciones y bucles",
+    "title_en": "Conditions and loops"
+  },
+  {
+    "number": 5,
+    "slug": "collections",
+    "folder": "leccion5_collections",
+    "source": "example/leccion5_collections/_collections.cpp",
+    "title_es": "Vector y map",
+    "title_en": "Vector and map"
+  },
+  {
+    "number": 6,
+    "slug": "strings",
+    "folder": "leccion6_strings",
+    "source": "example/leccion6_strings/_strings.cpp",
+    "title_es": "Texto y bytes",
+    "title_en": "Text and bytes"
+  },
+  {
+    "number": 7,
+    "slug": "references",
+    "folder": "leccion7_references",
+    "source": "example/leccion7_references/_references.cpp",
+    "title_es": "Referencias y punteros",
+    "title_en": "References and pointers"
+  },
+  {
+    "number": 8,
+    "slug": "data_models",
+    "folder": "leccion8_data_models",
+    "source": "example/leccion8_data_models/_data_models.cpp",
+    "title_es": "Structs y métodos",
+    "title_en": "Structs and methods"
+  },
+  {
+    "number": 9,
+    "slug": "optional",
+    "folder": "leccion9_optional",
+    "source": "example/leccion9_optional/_optional.cpp",
+    "title_es": "Ausencia con optional",
+    "title_en": "Absence with optional"
+  },
+  {
+    "number": 10,
+    "slug": "errors",
+    "folder": "leccion10_errors",
+    "source": "example/leccion10_errors/_errors.cpp",
+    "title_es": "Errores y excepciones",
+    "title_en": "Errors and exceptions"
+  },
+  {
+    "number": 11,
+    "slug": "interfaces",
+    "folder": "leccion11_interfaces",
+    "source": "example/leccion11_interfaces/_interfaces.cpp",
+    "title_es": "Clases abstractas",
+    "title_en": "Abstract classes"
+  },
+  {
+    "number": 12,
+    "slug": "templates",
+    "folder": "leccion12_templates",
+    "source": "example/leccion12_templates/_templates.cpp",
+    "title_es": "Templates",
+    "title_en": "Templates"
+  },
+  {
+    "number": 13,
+    "slug": "algorithms",
+    "folder": "leccion13_algorithms",
+    "source": "example/leccion13_algorithms/_algorithms.cpp",
+    "title_es": "Algoritmos y lambdas",
+    "title_en": "Algorithms and lambdas"
+  },
+  {
+    "number": 14,
+    "slug": "raii",
+    "folder": "leccion14_raii",
+    "source": "example/leccion14_raii/_raii.cpp",
+    "title_es": "RAII y smart pointers",
+    "title_en": "RAII and smart pointers"
+  },
+  {
+    "number": 15,
+    "slug": "concurrency",
+    "folder": "leccion15_concurrency",
+    "source": "example/leccion15_concurrency/_concurrency.cpp",
+    "title_es": "Concurrencia y future",
+    "title_en": "Concurrency and future"
+  },
+  {
+    "number": 16,
+    "slug": "testing",
+    "folder": "leccion16_testing",
+    "source": "example/leccion16_testing/_testing.cpp",
+    "title_es": "Pruebas y expectativas",
+    "title_en": "Tests and expectations"
+  },
+  {
+    "number": 17,
+    "slug": "areas",
+    "folder": "leccion17_areas",
+    "source": "example/leccion17_areas/_areas.cpp",
+    "title_es": "Áreas con menú y validación",
+    "title_en": "Areas with a validated menu"
+  },
+  {
+    "number": 18,
+    "slug": "oop",
+    "folder": "leccion18_oop",
+    "source": "example/leccion18_oop/_oop.cpp",
+    "title_es": "OOP, contratos y composición",
+    "title_en": "OOP, contracts, and composition"
+  }
+]
